@@ -1,0 +1,6 @@
+[submodule "upstream/mattpocock-skills"]
+	path = upstream/mattpocock-skills
+	url = https://github.com/mattpocock/skills.git
+[submodule "upstream/nature-skills"]
+	path = upstream/nature-skills
+	url = https://github.com/Yuan1z0825/nature-skills.git
