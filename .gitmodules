@@ -4,3 +4,6 @@
 [submodule "upstream/nature-skills"]
 	path = upstream/nature-skills
 	url = https://github.com/Yuan1z0825/nature-skills.git
+[submodule "upstream/lieflat-less-ai-tone"]
+	path = upstream/lieflat-less-ai-tone
+	url = https://github.com/larashero3-dotcom/lieflat-less-ai-tone.git

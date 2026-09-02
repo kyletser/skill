@@ -16,6 +16,7 @@ See [`AGENTS.md`](AGENTS.md) for the operating rules and [`CATALOG.md`](CATALOG.
 
 - `upstream/nature-skills`: academic research and Nature-style publication workflows.
 - `upstream/mattpocock-skills`: small, composable engineering and product workflows.
+- `upstream/lieflat-less-ai-tone`: whitelist-based cleanup of detectable AI-writing patterns in completed Chinese prose.
 
 The upstream repositories are pinned as Git submodules. Clone this library with:
 
